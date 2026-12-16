@@ -47,8 +47,8 @@ export default defineConfig({
 
 
     footer: {
-      message: 'Татарча өйрән | Learn Tatar language',
-      copyright: '© 2026'
+      message: 'Non-commercial educational project. Materials are provided for learning purposes only.',
+      copyright: '© 2025-2026 Татарча өйрән | Learn Tatar language'
     }
   }
 })
