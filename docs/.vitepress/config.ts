@@ -42,12 +42,12 @@ export default defineConfig({
 
     // Ссылки на соцсети в шапке (необязательно)
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/timntitimur-del/Learn-Tatar-langage' }
+      { icon: 'telegram', link: 'https://t.me/learntat' }
     ],
 
-    // Текст в подвале
+
     footer: {
-      message: 'Учим татарский вместе',
+      message: 'Татарча өйрән | Learn Tatar language',
       copyright: '© 2026'
     }
   }
