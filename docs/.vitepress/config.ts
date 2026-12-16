@@ -21,8 +21,8 @@ export default defineConfig({
   themeConfig: {
     // Верхнее меню навигации
     nav: [
-      { text: 'Главная', link: '/' },
-      { text: 'Статьи', link: '/alphabet/ru' }
+      { text: 'Баш бит | Home | Главная', link: '/' }
+      
     ],
 
     // Боковое меню: используем сгенерированный sidebar.json.
