@@ -4,4 +4,4 @@ https://t.me/learntat
 Learn Tatar language togheter.
 In English, Russian and Tatar languages.
 Хаталар турында мине гафу итегез.
-Сорау булсын миңа tatar@netavex.com хат җибәрегез.
+Сорау булса миңа tatar@netavex.com хат җибәрегез.
