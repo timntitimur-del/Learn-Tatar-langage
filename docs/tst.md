@@ -1,2 +1,2 @@
 Check check
-![[akbars.jpg]] 
+![images](/pics/akbars.jpg)
