@@ -1,3 +1,5 @@
 Check check
 ![akbars](/pics/xayvannar/isak.webp)
-\frac{1}{2}
+
+
+$ H_2SO_4 + Cu = CuSO_4 + {SO_2}^n + H_2O$
