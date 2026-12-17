@@ -1,2 +1,2 @@
 Check check
-![akbars](/pics/xayvannar/akbars.jpg)
+![akbars](/pics/xayvannar/isak.webp)
