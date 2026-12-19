@@ -1,6 +1,6 @@
 [Без перевода - without translation](/oyxayvannar/tt)
 # Өй хайваннар
-|Фото|Татарча|Русский|English|
+|Фото|Татарча |Русский |English|
 | :----: | :-------: | :-------------: | :---: |
 | ![et](/pics/oyxaywannar/et.jpg) | эт | собака | dog |
 | ![mache](/pics/oyxaywannar/mache.jpg) | мәче | кошка | cat |
