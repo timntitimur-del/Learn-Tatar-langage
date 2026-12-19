@@ -17,7 +17,7 @@
 | ![atech](/pics/oyxaywannar/atach.jpg) | әтәч | ätäç | 
 | ![chebi](/pics/oyxaywannar/chebi.jpg) | чеби | çebi | 
 | ![urdek](/pics/oyxaywannar/urdak.jpg) | үрдәк | ürdäk | 
-| ![kugel](/pics/oyxaywannar/kugal.jpg) | күгәл (ата үрдәк) | селезень | 
+| ![kugel](/pics/oyxaywannar/kugal.jpg) | күгәл (ата үрдәк) | kügäl (ata ürdäk) | 
 | ![kaz](/pics/oyxaywannar/qaz.jpg) | каз | qaz | 
 | ![bepke](/pics/oyxaywannar/bapka.jpg) | (үрдәк) бәпкә |  bäpkä | 
 | ![qazbepke](/pics/oyxaywannar/qazbapka.jpg) | (каз) бәпкә | bäpkä | 
