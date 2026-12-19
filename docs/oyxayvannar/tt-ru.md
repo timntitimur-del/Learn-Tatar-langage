@@ -13,7 +13,7 @@
 | ![kazhe](/pics/oyxaywannar/kaca.jpg) | кәҗә | коза | goat |
 | ![take](/pics/oyxaywannar/baran.jpg) | тәкә | козёл | billy goat / he-goat |
 | ![dungyz](/pics/oyxaywannar/dungiz.jpg) | дуңгыз | свинья | pig |
-| ![yort_kuyany](/pics/oyxaywannar/yortquyan) | йорт куяны | кролик | rabbit |
+| ![yort_kuyany](/pics/oyxaywannar/yortquyan.jpg) | йорт куяны | кролик | rabbit |
 | ![tavyk](/pics/oyxaywannar/taviq.jpg) | тавык | курица | hen / chicken |
 | ![atech](/pics/oyxaywannar/atach.jpg) | әтәч | петух | rooster |
 | ![chebi](/pics/oyxaywannar/chebi.jpg) | чеби | цыплёнок | chick |
