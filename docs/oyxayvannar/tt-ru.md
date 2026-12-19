@@ -4,7 +4,7 @@
 | :----: | :-------: | :-------------: | :---: |
 | ![et](/pics/oyxaywannar/et.jpg) | эт | собака | dog |
 | ![mache](/pics/oyxaywannar/mache.jpg) | мәче | кошка | cat |
-| ![syer](/pics/oyxaywannar/syer) | сыер | корова | cow |
+| ![syer](/pics/oyxaywannar/syer.jpg) | сыер | корова | cow |
 | ![ugez](/pics/oyxaywannar/ugez.jpg) | үгез | бык | bull |
 | ![at](/pics/oyxaywannar/at.jpg) | ат | лошадь | horse |
 | ![saryk](/pics/oyxaywannar/sariq.jpg) | сарык | овца | sheep |
