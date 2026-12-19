@@ -1,4 +1,4 @@
-[Без перевода - without translation](/oyxayvannar/tt)
+[Тәрҗемәсез - без перевода - without translation](/oyxayvannar/tt)
 # Өй хайваннар
 |Фото|Татарча |Русский |English|
 | :----: | :-------: | :-------------: | :---: |
