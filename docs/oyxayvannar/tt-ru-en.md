@@ -1,4 +1,4 @@
-[Latinça versiya](/oyxayvannar/tt)
+[Без перевода - without translation](/oyxayvannar/tt)
 # Өй хайваннар
 |Фото|Татарча|Русский|English|
 | :----: | :-------: | :-------------: | :---: |
@@ -9,7 +9,7 @@
 | ![at](/pics/oyxaywannar/at.jpg) | ат | лошадь | horse |
 | ![saryk](/pics/oyxaywannar/sariq.jpg) | сарык | овца | sheep |
 | ![kuchkar](/pics/oyxaywannar/baran.jpg) | кучкар | баран | ram |
-| ![beren]() | бәрән | ягнёнок | lamb |
+| ![beren](/pics/oyxaywannar/kechebaran.jpg) | бәрән | ягнёнок | lamb |
 | ![kazhe](/pics/oyxaywannar/kaca.jpg) | кәҗә | коза / козёл | goat |
 | ![dungyz](/pics/oyxaywannar/dungiz.jpg) | дуңгыз | свинья | pig |
 | ![yort_kuyany](/pics/oyxaywannar/yortquyan.jpg) | йорт куяны | кролик | rabbit |
@@ -21,5 +21,5 @@
 | ![kaz](/pics/oyxaywannar/qaz.jpg) | каз | гусь | goose |
 | ![bepke](/pics/oyxaywannar/bapka.jpg) | (үрдәк) бәпкә |  утёнок | duckling |
 | ![qazbepke](/pics/oyxaywannar/qazbapka.jpg) | (каз) бәпкә | гусёнок | gosling |
-| ![kurke]() | күркә | индюк | turkey |
+| ![kurke](/pics/oyxaywannar/Kurka.jpg) | күркә | индюк | turkey |
 
