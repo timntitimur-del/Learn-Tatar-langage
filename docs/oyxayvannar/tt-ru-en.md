@@ -1,4 +1,4 @@
-[Latinça versiya](/oyxayvannar/tt-en)
+[Latinça versiya](/oyxayvannar/tt)
 # Өй хайваннар
 |Фото|Татарча|Русский|English|
 | :----: | :-------: | :-------------: | :---: |
@@ -8,10 +8,9 @@
 | ![ugez](/pics/oyxaywannar/ugez.jpg) | үгез | бык | bull |
 | ![at](/pics/oyxaywannar/at.jpg) | ат | лошадь | horse |
 | ![saryk](/pics/oyxaywannar/sariq.jpg) | сарык | овца | sheep |
-| ![kuchkar]() | кучкар | баран | ram |
+| ![kuchkar](/pics/oyxaywannar/baran.jpg) | кучкар | баран | ram |
 | ![beren]() | бәрән | ягнёнок | lamb |
-| ![kazhe](/pics/oyxaywannar/kaca.jpg) | кәҗә | коза | goat |
-| ![take](/pics/oyxaywannar/baran.jpg) | тәкә | козёл | billy goat / he-goat |
+| ![kazhe](/pics/oyxaywannar/kaca.jpg) | кәҗә | коза / козёл | goat |
 | ![dungyz](/pics/oyxaywannar/dungiz.jpg) | дуңгыз | свинья | pig |
 | ![yort_kuyany](/pics/oyxaywannar/yortquyan.jpg) | йорт куяны | кролик | rabbit |
 | ![tavyk](/pics/oyxaywannar/taviq.jpg) | тавык | курица | hen / chicken |
